@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 The Final Ecosystem Goods and Services (FEGS) Document Reader is a deep learning technology designed to accelerate the process of identifying
 and prioritizing ecosystem services when existing information, in the form of written documents, is
 available. https://shiny.epa.gov/FEGS_Document_Reader
